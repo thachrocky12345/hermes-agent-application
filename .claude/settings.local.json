@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat /c/Users/thach/workstation/hermes-agent/.plans/*.md)",
+      "Bash(chmod +x /c/Users/thach/workstation/hermes-agent/.claude/hooks/post_init.sh)"
+    ]
+  }
+}
